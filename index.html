@@ -478,6 +478,20 @@
 
     .etapa-nota { font-size: 0.82rem; color: var(--gray); }
 
+    /* Las dos rutas lado a lado; tarjetas de igual alto con el precio abajo */
+    .rutas {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    .rutas .etapa { margin-bottom: 0; display: flex; flex-direction: column; }
+    .rutas .features-grid { grid-template-columns: 1fr; flex: 1; }
+    .rutas .perfil-paso { margin-top: auto; }
+    @media (max-width: 720px) {
+      .rutas { grid-template-columns: 1fr; }
+    }
+
     .features-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -1029,6 +1043,7 @@
       Con tu diagnóstico sabes dónde estás hoy. Desde ahí puedes tomar cualquiera de las dos rutas, cuando quieras.
     </p>
 
+    <div class="rutas">
     <div class="etapa">
       <div class="etapa-head">
         <span class="etapa-pill">Ruta 1</span>
@@ -1065,6 +1080,7 @@
           </div>
         </div>
       </div>
+    </div>
     </div>
 
     <div class="cta-group" style="margin-top:1.5rem;">
