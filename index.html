@@ -9,7 +9,7 @@
   ════════════════════════════════════════════════ -->
   <title>AI Career Builder — Trabajo remoto en USD con ayuda de la IA</title>
   <meta name="description"
-        content="¿Recién graduado, en un call center o mal pagado? Analiza tu CV gratis y descubre a qué trabajos remotos en USD encajas. Después elige tu ruta: AI Job Hunter para el trabajo remoto o una sesión 1:1 con Lucho para tu proyecto propio." />
+        content="¿Recién graduado, en un call center o mal pagado? Analiza tu CV gratis y revísalo 15 minutos con Lucho: te ayudo a trazar tu camino a un trabajo remoto en USD." />
   <meta name="keywords"
         content="trabajo remoto en dolares, trabajo remoto LATAM, analizar CV con IA, conseguir trabajo remoto sin experiencia, trabajo remoto call center, salir de un trabajo mal pagado, agentes IA carrera, Colombia, LATAM" />
   <meta name="author"   content="Luis Castro · @where_lucho" />
@@ -23,7 +23,7 @@
   <meta property="og:type"         content="website" />
   <meta property="og:url"          content="https://aicareerbuilder.app" />
   <meta property="og:title"        content="AI Career Builder — Sal de ese puesto mal remunerado con ayuda de la IA" />
-  <meta property="og:description"  content="El trabajo remoto es el medio. Lo tuyo es el fin. Analiza tu CV gratis y elige tu ruta: un trabajo remoto en USD con AI Job Hunter o tu proyecto propio con una sesión 1:1 con Lucho." />
+  <meta property="og:description"  content="El trabajo remoto es el medio. Lo tuyo es el fin. Analiza tu CV gratis y revísalo 15 minutos con Lucho: te ayudo a trazar tu camino a un trabajo remoto en USD." />
   <meta property="og:image"        content="https://aicareerbuilder.app/og-preview.png" />
   <meta property="og:image:width"  content="1200" />
   <meta property="og:image:height" content="630" />
@@ -37,7 +37,7 @@
   <meta name="twitter:site"        content="@where_lucho" />
   <meta name="twitter:creator"     content="@where_lucho" />
   <meta name="twitter:title"       content="AI Career Builder — Sal de ese puesto mal remunerado con ayuda de la IA" />
-  <meta name="twitter:description" content="El trabajo remoto es el medio. Lo tuyo es el fin. Analiza tu CV gratis y elige tu ruta: AI Job Hunter para el trabajo remoto o una sesión 1:1 con Lucho para tu proyecto propio." />
+  <meta name="twitter:description" content="El trabajo remoto es el medio. Lo tuyo es el fin. Analiza tu CV gratis y revísalo 15 minutos con Lucho: te ayudo a trazar tu camino a un trabajo remoto en USD." />
   <meta name="twitter:image"       content="https://aicareerbuilder.app/og-preview.png" />
 
   <!-- ═══════════════════════════════════════════════
@@ -49,33 +49,17 @@
     "@type": "WebApplication",
     "name": "AI Career Builder",
     "url": "https://aicareerbuilder.app",
-    "description": "Analiza tu CV gratis y elige tu ruta desde LATAM: un trabajo remoto en USD con AI Job Hunter (vacantes, CV adaptado a cada una y práctica de entrevistas) o tu proyecto propio con una sesión 1:1 con Lucho.",
+    "description": "Analiza tu CV gratis desde LATAM y revísalo 15 minutos con Lucho en una llamada gratis: te ayuda a trazar tu camino a un trabajo remoto en USD.",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
     "inLanguage": "es",
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Análisis de CV",
-        "price": "0",
-        "priceCurrency": "USD",
-        "description": "1 análisis de CV gratuito por usuario, con su PDF y una llamada gratis de 15 minutos con Lucho"
-      },
-      {
-        "@type": "Offer",
-        "name": "AI Job Hunter",
-        "price": "10",
-        "priceCurrency": "USD",
-        "description": "30 días de acceso a AI Job Hunter y 55 créditos; recarga de 100 créditos por USD 9"
-      },
-      {
-        "@type": "Offer",
-        "name": "Sesión 1:1 con Lucho",
-        "price": "30",
-        "priceCurrency": "USD",
-        "description": "Una sesión de 1 hora para empezar tu proyecto propio con IA, coordinada por WhatsApp"
-      }
-    ],
+    "offers": {
+      "@type": "Offer",
+      "name": "Análisis de CV + llamada de 15 min",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "1 análisis de CV gratuito por cuenta, con su PDF y una llamada gratis de 15 minutos con Lucho"
+    },
     "author": {
       "@type": "Person",
       "name": "Luis Castro",
@@ -443,55 +427,6 @@
       .hito-desc  { grid-area: 3 / 2; font-size: 0.85rem; }
     }
 
-    /* ── LAS DOS RUTAS ───────────────────────────── */
-    .etapa {
-      margin-bottom: 2.5rem;
-    }
-
-    .etapa-head {
-      display: flex;
-      align-items: baseline;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-      margin-bottom: 1rem;
-    }
-
-    .etapa-pill {
-      font-size: 0.65rem;
-      font-weight: 900;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--black);
-      background: var(--yellow);
-      padding: 0.2rem 0.7rem;
-      border-radius: 2rem;
-    }
-
-    .etapa-pill.dos { background: #2a2a2a; color: #B5B5B5; }
-
-    .etapa-title {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.5rem;
-      letter-spacing: 1.5px;
-      color: var(--white);
-    }
-
-    .etapa-nota { font-size: 0.82rem; color: var(--gray); }
-
-    /* Las dos rutas lado a lado; tarjetas de igual alto con el precio abajo */
-    .rutas {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1.5rem;
-      margin-bottom: 2.5rem;
-    }
-    .rutas .etapa { margin-bottom: 0; display: flex; flex-direction: column; }
-    .rutas .features-grid { grid-template-columns: 1fr; flex: 1; }
-    .rutas .perfil-paso { margin-top: auto; }
-    @media (max-width: 720px) {
-      .rutas { grid-template-columns: 1fr; }
-    }
-
     .features-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -796,8 +731,6 @@
       }
       .lista-movil .feature-card { background: none; border: none; border-radius: 0; padding: 0.9rem 1.25rem; }
       .lista-movil .feature-card + .feature-card { border-top: 1px solid #1e1e1e; }
-      .etapa-title { font-size: 1.4rem; }
-      .etapa-nota { flex-basis: 100%; }
 
       .step { gap: 1rem; padding: 1.25rem 0; }
       .step-num { font-size: 2.2rem; min-width: 2.4rem; }
@@ -842,8 +775,8 @@
     </p>
 
     <p class="hero-sub">
-      Analiza tu CV gratis: te ayudamos a conseguir un <strong>trabajo remoto en USD</strong>
-      con AI Job Hunter y a empezar tu proyecto propio en una sesión 1:1 con Lucho.
+      Analiza tu CV gratis y revísalo conmigo en una llamada de 15 minutos: te ayudo a trazar
+      tu camino a un <strong>trabajo remoto en USD</strong>.
     </p>
 
     <div class="cta-group">
@@ -853,7 +786,7 @@
       <a href="#como-funciona" class="btn-secondary">Ver cómo funciona</a>
     </div>
 
-    <p class="hero-nota">Solo necesitas tu CV en PDF o Word y tu correo.</p>
+    <p class="hero-nota">El análisis y la llamada son gratis. Solo necesitas tu CV y tu correo.</p>
   </section>
 
   <!-- TRUST BAR -->
@@ -984,10 +917,10 @@
       <div class="step">
         <div class="step-num">03</div>
         <div>
-          <div class="step-title">Recibe tu diagnóstico</div>
+          <div class="step-title">Recibe tu diagnóstico y agenda 15 minutos con Lucho</div>
           <div class="step-desc">
-            En minutos te llega al correo: tu diagnóstico en PDF y el enlace para
-            agendar una llamada gratis de 15 minutos con Lucho para revisar tu CV.
+            En minutos te llega al correo tu diagnóstico en PDF, con el enlace para agendar
+            una llamada gratis de 15 minutos: lo revisamos juntos y defines tu siguiente paso.
           </div>
         </div>
       </div>
@@ -1035,56 +968,41 @@
     <p class="camino-tagline">EL TRABAJO REMOTO ES EL MEDIO. <em>LO TUYO ES EL FIN.</em></p>
   </section>
 
-  <!-- LAS DOS RUTAS (después del análisis) -->
-  <section class="section" id="herramientas">
+  <!-- LA LLAMADA (el siguiente paso después del análisis) -->
+  <section class="section" id="llamada">
     <p class="section-label">Después de tu análisis</p>
-    <h2 class="section-title con-sub">DOS RUTAS. <em>ELIGE LA TUYA.</em></h2>
+    <h2 class="section-title con-sub">15 MINUTOS <em>CON LUCHO</em></h2>
     <p class="section-sub">
-      Con tu diagnóstico sabes dónde estás hoy. Desde ahí puedes tomar cualquiera de las dos rutas, cuando quieras.
+      Con tu diagnóstico te llega el enlace para agendar una llamada conmigo. Es gratis,
+      no pide tarjeta y no te compromete a nada.
     </p>
 
-    <div class="rutas">
-    <div class="etapa">
-      <div class="etapa-head">
-        <span class="etapa-pill">Ruta 1</span>
-        <span class="etapa-title">🌎 Trabajo remoto</span>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">📄</div>
+        <div class="feature-name">Revisamos tu diagnóstico</div>
+        <div class="feature-desc">
+          Lo vemos juntos: dónde estás hoy y qué dice tu CV de ti.
+        </div>
       </div>
-      <div class="features-grid">
-        <div class="feature-card perfil-card">
-          <div class="feature-icon">🎯</div>
-          <div class="feature-name">AI Job Hunter</div>
-          <div class="feature-desc">
-            Vacantes remotas en USD de cualquier cargo, tu CV adaptado a cada una y práctica de entrevistas. Incluye roles de entrada sin título.
-          </div>
-          <div class="perfil-paso">
-            <span>→</span> Pruébalo gratis con 15 créditos. Después, USD 10 por 30 días con 55 créditos.
-          </div>
+      <div class="feature-card">
+        <div class="feature-icon">🎯</div>
+        <div class="feature-name">Te digo a qué apuntar</div>
+        <div class="feature-desc">
+          Con honestidad: a qué trabajos remotos en USD puedes apuntar y qué te falta para llegar.
+        </div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🧭</div>
+        <div class="feature-name">Sales con tu siguiente paso</div>
+        <div class="feature-desc">
+          Sabes qué hacer después de colgar, sin compromiso.
         </div>
       </div>
     </div>
 
-    <div class="etapa">
-      <div class="etapa-head">
-        <span class="etapa-pill dos">Ruta 2</span>
-        <span class="etapa-title">🚀 Proyecto propio</span>
-      </div>
-      <div class="features-grid">
-        <div class="feature-card perfil-card">
-          <div class="feature-icon">🤝</div>
-          <div class="feature-name">Sesión 1:1 con Lucho</div>
-          <div class="feature-desc">
-            Una hora con Lucho para revisar tu idea y ver cómo empezar tu proyecto propio con IA.
-          </div>
-          <div class="perfil-paso">
-            <span>→</span> USD 30, pago único. Lucho te escribe por WhatsApp en las próximas 48 horas para cuadrar el horario.
-          </div>
-        </div>
-      </div>
-    </div>
-    </div>
-
-    <div class="cta-group" style="margin-top:1.5rem;">
-      <a href="https://app.aicareerbuilder.app" class="btn-primary" data-cta="herramientas" target="_blank" rel="noopener">
+    <div class="cta-group" style="margin-top:2rem;">
+      <a href="https://app.aicareerbuilder.app" class="btn-primary" data-cta="llamada" target="_blank" rel="noopener">
         Empezar gratis con mi CV →
       </a>
     </div>
@@ -1123,14 +1041,15 @@
         <summary>¿Necesito saber inglés?</summary>
         <p>
           Para empezar, no. El diagnóstico estima tu nivel y te muestra a qué roles encajas hoy.
-          AI Job Hunter incluye roles de entrada que se trabajan en español.
+          En la llamada vemos a qué puedes apuntar con el inglés que tienes y qué tan largo es el camino.
         </p>
       </details>
       <details open>
         <summary>¿Y si no tengo experiencia ni título?</summary>
         <p>
-          También hay camino. AI Job Hunter incluye roles de entrada que no piden título,
-          como asistente virtual, atención al cliente o digitación de datos.
+          También hay camino: hay roles de entrada que no piden título, como asistente virtual,
+          atención al cliente o digitación de datos. En la llamada vemos a qué puedes apuntar hoy
+          y qué tan largo es el camino.
         </p>
       </details>
       <details open>
@@ -1143,11 +1062,9 @@
       <details open>
         <summary>¿Cuánto cuesta?</summary>
         <p>
-          El análisis de tu CV y la llamada de 15 minutos con Lucho son gratis y no piden tarjeta.
-          Al crear tu cuenta recibes 15 créditos para probar AI Job Hunter. Si quieres seguir,
-          cuesta USD 10 por 30 días con 55 créditos, y puedes recargar 100 créditos por USD 9.
-          La sesión 1:1 con Lucho para tu proyecto propio cuesta USD 30, pago único.
-          No hay mensualidades ni cobros automáticos.
+          El análisis de tu CV y la llamada de 15 minutos son gratis: no piden tarjeta y
+          no te comprometen a nada. Si en la llamada vemos que te sirve un acompañamiento,
+          te cuento qué incluye y cuánto cuesta, y decides tú.
         </p>
       </details>
       <details open>
@@ -1173,7 +1090,7 @@
   <div class="cta-final-wrap">
     <div class="cta-final">
       <h2>NO PASES OTRO AÑO EN EL MISMO LUGAR</h2>
-      <p>El primer paso es gratis: sube tu CV y descubre a qué trabajos remotos en USD encaja tu perfil.</p>
+      <p>El primer paso es gratis: sube tu CV y revísalo 15 minutos conmigo.</p>
       <a href="https://app.aicareerbuilder.app" class="btn-primary" data-cta="cierre" target="_blank" rel="noopener">
         Analizar mi CV gratis →
       </a>
@@ -1283,7 +1200,7 @@
     if (decision() === '1') { cargarPixel(); }
     if (decision() === null || location.hash === '#publicidad') { abrirAviso(); }
 
-    // ViewContent: la persona llegó a la sección de las dos rutas y sus precios.
+    // ViewContent: la persona llegó a la sección de la llamada gratis de 15 min.
     // Sale una vez por visita y solo si aceptó la publicidad, la haya aceptado
     // antes o después de ver la sección.
     var vioOferta = false, avisoOferta = false;
@@ -1292,11 +1209,11 @@
       avisoOferta = true;
       ttq.track('ViewContent', {
         content_type: 'product',
-        content_id: 'agentes',
-        content_name: 'Job Hunter y sesión 1:1'
+        content_id: 'llamada',
+        content_name: 'Llamada gratis de 15 min'
       });
     }
-    var oferta = document.getElementById('herramientas');
+    var oferta = document.getElementById('llamada');
     if (oferta && 'IntersectionObserver' in window) {
       new IntersectionObserver(function (entradas, observador) {
         if (!entradas[0].isIntersecting) { return; }

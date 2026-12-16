@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tu pago — AI Career Builder</title>
+  <!-- Regreso de los enlaces de pago del Remote USD Challenge (MercadoPago). No va en el sitemap. -->
+  <meta name="robots" content="noindex, nofollow" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;700;900&display=swap"
+        rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --yellow:  #F5E500;
+      --black:   #0A0A0A;
+      --white:   #FFFFFF;
+      --gray:    #888888;
+      --text:    #D9D9D9;
+      --surface: #111111;
+      --line:    #262626;
+    }
+
+    body {
+      background-color: var(--black);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.7;
+      -webkit-text-size-adjust: 100%;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .topbar {
+      padding: 1.1rem 1.25rem;
+      border-bottom: 1px solid #1a1a1a;
+    }
+
+    .brand {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.4rem;
+      letter-spacing: 3px;
+      color: var(--yellow);
+      text-decoration: none;
+    }
+
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 3rem 1.25rem 4rem;
+    }
+
+    .estado[hidden] { display: none; }
+
+    .kicker {
+      font-size: 0.8rem;
+      font-weight: 900;
+      letter-spacing: 2px;
+      color: var(--yellow);
+    }
+
+    h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2.6rem, 9vw, 4rem);
+      line-height: 1;
+      letter-spacing: 1px;
+      color: var(--white);
+      margin: 0.5rem 0 1rem;
+    }
+
+    .lead { color: var(--white); font-size: 1.15rem; }
+
+    h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+      color: var(--white);
+      margin: 2.25rem 0 0.75rem;
+    }
+
+    .pasos { list-style: none; counter-reset: paso; }
+
+    .pasos li {
+      counter-increment: paso;
+      position: relative;
+      padding-left: 2.6rem;
+      margin-bottom: 1rem;
+    }
+
+    .pasos li::before {
+      content: counter(paso);
+      position: absolute;
+      left: 0;
+      top: 0.1rem;
+      width: 1.8rem;
+      height: 1.8rem;
+      border-radius: 50%;
+      background: var(--yellow);
+      color: var(--black);
+      font-weight: 900;
+      font-size: 0.95rem;
+      line-height: 1.8rem;
+      text-align: center;
+    }
+
+    .garantia {
+      margin-top: 2rem;
+      border: 2px solid var(--yellow);
+      border-radius: 6px;
+      padding: 1rem 1.25rem;
+      color: var(--white);
+    }
+
+    .garantia strong { color: var(--yellow); }
+
+    .boton {
+      display: inline-block;
+      margin-top: 2rem;
+      background: var(--yellow);
+      color: var(--black);
+      font-weight: 900;
+      text-decoration: none;
+      padding: 0.9rem 1.5rem;
+      border-radius: 4px;
+    }
+
+    .boton:hover { filter: brightness(0.92); }
+
+    .nota { margin-top: 1rem; color: var(--gray); font-size: 0.9rem; }
+
+    footer {
+      border-top: 1px solid #1a1a1a;
+      padding: 1.5rem 1.25rem;
+      text-align: center;
+      color: var(--gray);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      line-height: 1.6;
+    }
+
+    footer p + p { margin-top: 0.5rem; }
+    footer a { color: var(--yellow); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.35rem 1.25rem;
+    }
+
+    .footer-legal { font-weight: 400; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a href="/" class="brand">AI CAREER BUILDER</a>
+  </header>
+
+  <main>
+    <section class="estado" data-estado="mes1">
+      <p class="kicker">REMOTE USD CHALLENGE</p>
+      <h1>Recibí tu pago</h1>
+      <p class="lead">Gracias por confiar en mí. Ya tienes tu cupo en el AI Career Builder · Remote USD Challenge.</p>
+
+      <h2>Lo que sigue</h2>
+      <ol class="pasos">
+        <li>En menos de 24 horas te escribo a tu correo con tus fechas y el enlace de tu workspace: la hoja con tu tarea de cada semana, tus números y tus enlaces.</li>
+        <li>Te llega la invitación de Google Calendar con el enlace de Meet para tus 8 sesiones.</li>
+        <li>Para la sesión 1, ten a mano tu CV actual, el enlace de tu LinkedIn (si tienes) y tres respuestas: qué cargo te gustaría, cuánto ganas hoy y cuánto te gustaría ganar.</li>
+      </ol>
+
+      <p class="garantia"><strong>Garantía de la primera sesión:</strong> si después de la sesión 1 sientes que no es para ti, me lo dices en 48 horas y te devuelvo este pago completo.</p>
+
+      <a class="boton" href="https://wa.me/573208582372?text=Hola%20Lucho%2C%20ya%20pagu%C3%A9%20el%20Remote%20USD%20Challenge" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+      <p class="nota">MercadoPago te manda el comprobante a tu correo.</p>
+    </section>
+
+    <section class="estado" data-estado="mes2" hidden>
+      <p class="kicker">REMOTE USD CHALLENGE</p>
+      <h1>Recibí tu segundo pago</h1>
+      <p class="lead">Seguimos con el mes 2: las sesiones 5 a 8, en el mismo horario y con el mismo enlace de Meet. No tienes que hacer nada más.</p>
+
+      <a class="boton" href="https://wa.me/573208582372?text=Hola%20Lucho%2C%20ya%20pagu%C3%A9%20el%20mes%202%20del%20Remote%20USD%20Challenge" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+      <p class="nota">MercadoPago te manda el comprobante a tu correo.</p>
+    </section>
+
+    <section class="estado" data-estado="proceso" hidden>
+      <p class="kicker">REMOTE USD CHALLENGE</p>
+      <h1>Tu pago está en proceso</h1>
+      <p class="lead">MercadoPago todavía lo está confirmando. Pasa con PSE o con pagos en efectivo, y puede tardar unas horas.</p>
+
+      <h2>Lo que sigue</h2>
+      <ol class="pasos">
+        <li>Si pagaste en efectivo, completa el pago antes de la fecha que dice tu recibo.</li>
+        <li>Cuando se acredite, MercadoPago te manda el comprobante y yo te escribo a tu correo con los siguientes pasos.</li>
+      </ol>
+
+      <a class="boton" href="https://wa.me/573208582372" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+    </section>
+
+    <section class="estado" data-estado="fallo" hidden>
+      <p class="kicker">REMOTE USD CHALLENGE</p>
+      <h1>Tu pago no se completó</h1>
+      <p class="lead">MercadoPago no aprobó el pago. A veces pasa por seguridad, aunque todo esté bien.</p>
+
+      <h2>Qué puedes hacer</h2>
+      <ol class="pasos">
+        <li>Intenta de nuevo con el enlace de mi correo. Si vuelve a pasar, prueba con otra tarjeta o con PSE.</li>
+        <li>Si no funciona, escríbeme por WhatsApp y lo resolvemos.</li>
+      </ol>
+
+      <a class="boton" href="https://wa.me/573208582372?text=Hola%20Lucho%2C%20mi%20pago%20del%20Remote%20USD%20Challenge%20no%20pas%C3%B3" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+    </section>
+
+    <section class="estado" data-estado="sinpago" hidden>
+      <p class="kicker">REMOTE USD CHALLENGE</p>
+      <h1>Todavía no hay un pago</h1>
+      <p class="lead">Saliste de MercadoPago sin pagar. Cuando quieras empezar, usa el enlace de mi correo.</p>
+      <p class="nota">¿Te quedó alguna duda antes de pagar? Escríbeme y la resolvemos.</p>
+
+      <a class="boton" href="https://wa.me/573208582372" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+    </section>
+  </main>
+
+  <footer>
+    <p class="footer-links">
+      <a href="/terminos">Términos y condiciones</a>
+      <a href="/privacidad">Política de datos</a>
+      <a href="/reembolsos">Reembolsos</a>
+    </p>
+    <p>
+      Soporte: <a href="mailto:soporte@aicareerbuilder.app">soporte@aicareerbuilder.app</a>
+      · WhatsApp <a href="https://wa.me/573208582372" target="_blank" rel="noopener">+57 320 858 2372</a>
+    </p>
+    <p class="footer-legal">Luis Felipe Castro Calderón · NIT 1022410623-9 · Bogotá D.C., Colombia</p>
+  </footer>
+
+  <script>
+    // MercadoPago agrega ?status=…&external_reference=… al volver; «Volver a la tienda» sin pagar trae status=null
+    (function () {
+      var p = new URLSearchParams(location.search);
+      var status = p.get('status') || p.get('collection_status') || '';
+      var estado = 'sinpago';
+      if (status === 'approved') {
+        estado = (p.get('external_reference') || '').indexOf('mes-2') !== -1 ? 'mes2' : 'mes1';
+      } else if (status === 'pending' || status === 'in_process' || status === 'authorized') {
+        estado = 'proceso';
+      } else if (status === 'rejected' || status === 'cancelled') {
+        estado = 'fallo';
+      }
+      document.querySelectorAll('.estado').forEach(function (s) {
+        s.hidden = s.getAttribute('data-estado') !== estado;
+      });
+    })();
+  </script>
+</body>
+</html>
