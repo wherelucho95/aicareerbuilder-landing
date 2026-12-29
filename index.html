@@ -9,9 +9,9 @@
   ════════════════════════════════════════════════ -->
   <title>AI Career Builder — Trabajo remoto en USD con ayuda de la IA</title>
   <meta name="description"
-        content="¿Recién graduado, en un call center o mal pagado? Analiza tu CV gratis y revísalo 15 minutos con Lucho: te ayudo a trazar tu camino a un trabajo remoto en USD." />
+        content="¿Recién graduado, en un call center, mal pagado o con una idea propia? Analiza tu CV gratis o describe tu proyecto y revísalo 15 minutos con Lucho: te ayudo con tu camino a un trabajo remoto en USD o a potenciar tu idea con la IA." />
   <meta name="keywords"
-        content="trabajo remoto en dolares, trabajo remoto LATAM, analizar CV con IA, conseguir trabajo remoto sin experiencia, trabajo remoto call center, salir de un trabajo mal pagado, agentes IA carrera, Colombia, LATAM" />
+        content="trabajo remoto en dolares, trabajo remoto LATAM, analizar CV con IA, conseguir trabajo remoto sin experiencia, trabajo remoto call center, salir de un trabajo mal pagado, emprender con IA, idea de negocio con IA, agentes IA carrera, Colombia, LATAM" />
   <meta name="author"   content="Luis Castro · @where_lucho" />
   <meta name="robots"   content="index, follow" />
   <link rel="canonical" href="https://aicareerbuilder.app" />
@@ -23,7 +23,7 @@
   <meta property="og:type"         content="website" />
   <meta property="og:url"          content="https://aicareerbuilder.app" />
   <meta property="og:title"        content="AI Career Builder — Sal de ese puesto mal remunerado con ayuda de la IA" />
-  <meta property="og:description"  content="El trabajo remoto es el medio. Lo tuyo es el fin. Analiza tu CV gratis y revísalo 15 minutos con Lucho: te ayudo a trazar tu camino a un trabajo remoto en USD." />
+  <meta property="og:description"  content="El trabajo remoto es el medio. Lo tuyo es el fin. Analiza tu CV gratis o describe tu proyecto y revísalo 15 minutos con Lucho: trabajo remoto en USD o tu idea, con ayuda de la IA." />
   <meta property="og:image"        content="https://aicareerbuilder.app/og-preview.png" />
   <meta property="og:image:width"  content="1200" />
   <meta property="og:image:height" content="630" />
@@ -37,7 +37,7 @@
   <meta name="twitter:site"        content="@where_lucho" />
   <meta name="twitter:creator"     content="@where_lucho" />
   <meta name="twitter:title"       content="AI Career Builder — Sal de ese puesto mal remunerado con ayuda de la IA" />
-  <meta name="twitter:description" content="El trabajo remoto es el medio. Lo tuyo es el fin. Analiza tu CV gratis y revísalo 15 minutos con Lucho: te ayudo a trazar tu camino a un trabajo remoto en USD." />
+  <meta name="twitter:description" content="El trabajo remoto es el medio. Lo tuyo es el fin. Analiza tu CV gratis o describe tu proyecto y revísalo 15 minutos con Lucho: trabajo remoto en USD o tu idea, con ayuda de la IA." />
   <meta name="twitter:image"       content="https://aicareerbuilder.app/og-preview.png" />
 
   <!-- ═══════════════════════════════════════════════
@@ -49,16 +49,16 @@
     "@type": "WebApplication",
     "name": "AI Career Builder",
     "url": "https://aicareerbuilder.app",
-    "description": "Analiza tu CV gratis desde LATAM y revísalo 15 minutos con Lucho en una llamada gratis: te ayuda a trazar tu camino a un trabajo remoto en USD.",
+    "description": "Analiza tu CV gratis desde LATAM o describe tu proyecto, y revísalo 15 minutos con Lucho en una llamada gratis: te ayuda a trazar tu camino a un trabajo remoto en USD o a potenciar tu idea con la IA.",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
     "inLanguage": "es",
     "offers": {
       "@type": "Offer",
-      "name": "Análisis de CV + llamada de 15 min",
+      "name": "Análisis de CV o revisión de tu proyecto + llamada de 15 min",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "1 análisis de CV gratuito por cuenta, con su PDF y una llamada gratis de 15 minutos con Lucho"
+      "description": "1 análisis de CV gratuito por cuenta, con su PDF, o la revisión de tu proyecto, y una llamada gratis de 15 minutos con Lucho"
     },
     "author": {
       "@type": "Person",
@@ -461,6 +461,8 @@
 
     /* tarjetas "¿Es para ti?": la situación y lo que descubre cada perfil */
     .perfil-card { display: flex; flex-direction: column; }
+    /* los 4 puntos de partida en 2×2: con 3 columnas el cuarto quedaba solo */
+    .features-grid.perfiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .perfil-card .feature-desc { margin-bottom: 0.9rem; }
 
     .perfil-paso {
@@ -472,6 +474,11 @@
     }
 
     .perfil-paso span { color: var(--yellow); font-weight: 900; }
+
+    /* El camino: quien ya tiene una idea empieza por la meta */
+    .camino-atajo { text-align: center; color: var(--gray); font-size: 0.95rem; margin-top: 1rem; }
+    .camino-atajo a { color: var(--yellow); font-weight: 700; text-decoration: none; }
+    .camino-atajo a:hover { text-decoration: underline; }
 
     /* ── STEPS ───────────────────────────────────── */
     .steps { display: flex; flex-direction: column; gap: 0; }
@@ -505,35 +512,6 @@
     }
 
     .step-desc { font-size: 0.92rem; color: var(--gray); }
-
-    /* ── OUTPUT PREVIEW ──────────────────────────── */
-    .output-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
-      gap: 1rem;
-    }
-
-    .output-card {
-      background: var(--surface);
-      border: 1px solid #1e1e1e;
-      border-left: 3px solid var(--yellow);
-      border-radius: 0 6px 6px 0;
-      padding: 1.25rem 1.25rem 1.25rem 1rem;
-    }
-
-    .output-card-title {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.05rem;
-      letter-spacing: 1.5px;
-      color: var(--yellow);
-      margin-bottom: 0.4rem;
-    }
-
-    .output-card-desc {
-      font-size: 0.9rem;
-      color: var(--gray);
-      line-height: 1.5;
-    }
 
     /* ── CTA FINAL ───────────────────────────────── */
     .cta-final {
@@ -698,7 +676,7 @@
       .btn-primary.nav-cta { font-size: 0.7rem; padding: 0.8rem; }
 
       .hero { padding: 2.5rem 1.5rem 3rem; }
-      .badge { font-size: 0.66rem; letter-spacing: 1.5px; margin-bottom: 1.25rem; }
+      .badge { font-size: 0.62rem; letter-spacing: 0.8px; padding: 0.35rem 0.75rem; margin-bottom: 1.25rem; white-space: nowrap; }
       h1 { font-size: clamp(2.2rem, 10.8vw, 3.2rem); letter-spacing: 2px; }
       .hero-sub { margin-bottom: 1.75rem; }
 
@@ -721,6 +699,7 @@
       .feature-desc { margin-top: 0.45rem; }
       .perfil-card .feature-desc { margin-bottom: 0.75rem; }
       .perfil-paso { padding-top: 0.75rem; }
+      .features-grid.perfiles { grid-template-columns: 1fr; }
 
       /* etapa 2: una sola tarjeta con sus 3 herramientas en lista */
       .features-grid.lista-movil {
@@ -758,42 +737,43 @@
     <div class="nav-right">
       <span class="nav-by">BY @WHERE_LUCHO</span>
       <a href="https://app.aicareerbuilder.app" class="btn-primary nav-cta" data-cta="nav" target="_blank" rel="noopener">
-        Analizar <span class="nav-mi">mi </span>CV gratis
+        Comienza gratis
       </a>
     </div>
   </nav>
 
-  <!-- HERO (le habla a Camilo: dolor + sus 3 situaciones + promesa como ayuda) -->
+  <!-- HERO (le habla a Camilo: dolor + sus 3 situaciones y la idea propia + promesa como ayuda) -->
   <section class="hero">
-    <span class="badge">🌎 Trabajo remoto · Empieza gratis</span>
+    <span class="badge">🌎 Trabajo remoto · 🚀 Proyecto propio</span>
 
     <h1>SAL DE ESE PUESTO<br /><span>MAL REMUNERADO</span><br />CON AYUDA DE LA IA</h1>
 
     <p class="hero-hook">
-      ¿Eres recién graduado, trabajas en un call center o eres un profesional
-      mal pagado? <a href="#el-camino">Este es el camino que te propongo ↓</a>
+      ¿Eres recién graduado, trabajas en un call center, eres un profesional mal pagado
+      o tienes una idea que quieres sacar adelante? <a href="#el-camino">Este es el camino que te propongo ↓</a>
     </p>
 
     <p class="hero-sub">
-      Analiza tu CV gratis y revísalo conmigo en una llamada de 15 minutos: te ayudo a trazar
-      tu camino a un <strong>trabajo remoto en USD</strong>.
+      Analiza tu CV gratis o describe tu proyecto, y revísalo conmigo en una llamada de 15 minutos:
+      te ayudo a trazar tu camino a un <strong>trabajo remoto en USD</strong> o a
+      <strong>potenciar tu idea con la IA</strong>.
     </p>
 
     <div class="cta-group">
       <a href="https://app.aicareerbuilder.app" class="btn-primary" data-cta="hero" target="_blank" rel="noopener">
-        Analizar mi CV gratis →
+        Comienza gratis →
       </a>
       <a href="#como-funciona" class="btn-secondary">Ver cómo funciona</a>
     </div>
 
-    <p class="hero-nota">El análisis y la llamada son gratis. Solo necesitas tu CV y tu correo.</p>
+    <p class="hero-nota">Es gratis y solo necesitas tu correo (y tu CV, si buscas trabajo remoto).</p>
   </section>
 
   <!-- TRUST BAR -->
   <div class="trust">
     <div class="trust-item">
       <span class="trust-num">Gratis</span>
-      <span class="trust-label">tu análisis de CV</span>
+      <span class="trust-label">el análisis y la llamada</span>
     </div>
     <div class="trust-item">
       <span class="trust-num">Sin tarjeta</span>
@@ -809,12 +789,12 @@
     </div>
   </div>
 
-  <!-- ¿ES PARA TI? (las 3 situaciones de Camilo) -->
+  <!-- ¿ES PARA TI? (las 3 situaciones de Camilo y quien tiene una idea propia) -->
   <section class="section">
     <p class="section-label">¿Es para ti?</p>
-    <h2 class="section-title">TRES PUNTOS DE PARTIDA. <em>UN MISMO CAMINO.</em></h2>
+    <h2 class="section-title">CUATRO PUNTOS DE PARTIDA. <em>UN MISMO PRIMER PASO.</em></h2>
 
-    <div class="features-grid">
+    <div class="features-grid perfiles">
       <div class="feature-card perfil-card">
         <div class="feature-icon">🎓</div>
         <div class="feature-name">Recién graduado</div>
@@ -845,45 +825,16 @@
           <span>→</span> Mira a qué cargos remotos en USD encajas y qué te falta para llegar.
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- TU DIAGNÓSTICO GRATIS (la puerta de entrada) -->
-  <section class="section" id="diagnostico">
-    <p class="section-label">El primer paso — gratis</p>
-    <h2 class="section-title">TU DIAGNÓSTICO DE CARRERA, <em>EN MINUTOS</em></h2>
-
-    <div class="output-grid">
-      <div class="output-card">
-        <div class="output-card-title">DÓNDE ESTÁS HOY</div>
-        <div class="output-card-desc">
-          Tu nivel y la fortaleza de tu CV que quizá no estás aprovechando.
+      <div class="feature-card perfil-card">
+        <div class="feature-icon">🚀</div>
+        <div class="feature-name">Emprendedor con una idea</div>
+        <div class="feature-desc">
+          Tienes una idea en mente y quieres potenciarla con la IA, sin perder tiempo ni plata.
+        </div>
+        <div class="perfil-paso">
+          <span>→</span> Cuéntame tu proyecto y vemos cómo usar la IA de forma eficiente para sacarlo adelante.
         </div>
       </div>
-      <div class="output-card">
-        <div class="output-card-title">A QUÉ TRABAJOS REMOTOS ENCAJAS</div>
-        <div class="output-card-desc">
-          Los cargos remotos en USD donde tu perfil encaja hoy, y por qué.
-        </div>
-      </div>
-      <div class="output-card">
-        <div class="output-card-title">QUÉ CORREGIR EN TU CV</div>
-        <div class="output-card-desc">
-          Lo que hoy te frena en los filtros automáticos (ATS) y cómo arreglarlo.
-        </div>
-      </div>
-      <div class="output-card">
-        <div class="output-card-title">PDF + LLAMADA GRATIS DE 15 MIN</div>
-        <div class="output-card-desc">
-          Te llevas todo en PDF y puedes agendar 15 minutos con Lucho para revisarlo.
-        </div>
-      </div>
-    </div>
-
-    <div class="cta-group" style="margin-top:2rem;">
-      <a href="https://app.aicareerbuilder.app" class="btn-primary" data-cta="diagnostico" target="_blank" rel="noopener">
-        Analizar mi CV gratis →
-      </a>
     </div>
   </section>
 
@@ -899,7 +850,7 @@
           <div class="step-title">Entra con tu correo</div>
           <div class="step-desc">
             Te llega un enlace de acceso, sin contraseñas. Es lo único que te pedimos
-            para tu análisis gratis.
+            para empezar.
           </div>
         </div>
       </div>
@@ -907,9 +858,10 @@
       <div class="step">
         <div class="step-num">02</div>
         <div>
-          <div class="step-title">Sube tu CV</div>
+          <div class="step-title">Sube tu CV o describe tu proyecto</div>
           <div class="step-desc">
-            En PDF o Word. La IA lo lee completo: experiencia, habilidades y estudios.
+            Si buscas trabajo remoto, sube tu CV en PDF o Word y la IA lo lee completo. Si tienes
+            una idea, cuéntamela en una o dos frases.
           </div>
         </div>
       </div>
@@ -917,10 +869,11 @@
       <div class="step">
         <div class="step-num">03</div>
         <div>
-          <div class="step-title">Recibe tu diagnóstico y agenda 15 minutos con Lucho</div>
+          <div class="step-title">Agenda 15 minutos con Lucho</div>
           <div class="step-desc">
-            En minutos te llega al correo tu diagnóstico en PDF, con el enlace para agendar
-            una llamada gratis de 15 minutos: lo revisamos juntos y defines tu siguiente paso.
+            Con tu CV, te llega al correo tu diagnóstico en PDF; con tu proyecto, lo leo antes de
+            hablar. En los dos casos agendas una llamada gratis de 15 minutos: lo revisamos juntos
+            y defines tu siguiente paso.
           </div>
         </div>
       </div>
@@ -966,30 +919,32 @@
     </div>
 
     <p class="camino-tagline">EL TRABAJO REMOTO ES EL MEDIO. <em>LO TUYO ES EL FIN.</em></p>
+    <p class="camino-atajo">¿Ya tienes una idea en marcha? Empezamos por la meta:
+      <a href="https://app.aicareerbuilder.app" data-cta="camino-proyecto" target="_blank" rel="noopener">describe tu proyecto →</a></p>
   </section>
 
-  <!-- LA LLAMADA (el siguiente paso después del análisis) -->
+  <!-- LA LLAMADA (el siguiente paso después del análisis o del proyecto) -->
   <section class="section" id="llamada">
-    <p class="section-label">Después de tu análisis</p>
+    <p class="section-label">Después de tu análisis o tu proyecto</p>
     <h2 class="section-title con-sub">15 MINUTOS <em>CON LUCHO</em></h2>
     <p class="section-sub">
-      Con tu diagnóstico te llega el enlace para agendar una llamada conmigo. Es gratis,
+      Con tu diagnóstico, o después de contarme tu proyecto, agendas una llamada conmigo. Es gratis,
       no pide tarjeta y no te compromete a nada.
     </p>
 
     <div class="features-grid">
       <div class="feature-card">
         <div class="feature-icon">📄</div>
-        <div class="feature-name">Revisamos tu diagnóstico</div>
+        <div class="feature-name">Revisamos tu caso</div>
         <div class="feature-desc">
-          Lo vemos juntos: dónde estás hoy y qué dice tu CV de ti.
+          Tu diagnóstico o tu proyecto: dónde estás hoy y qué quieres lograr.
         </div>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🎯</div>
         <div class="feature-name">Te digo a qué apuntar</div>
         <div class="feature-desc">
-          Con honestidad: a qué trabajos remotos en USD puedes apuntar y qué te falta para llegar.
+          Con honestidad: a qué trabajos remotos en USD puedes apuntar o cómo la IA puede impulsar tu idea, y qué te falta.
         </div>
       </div>
       <div class="feature-card">
@@ -1003,7 +958,7 @@
 
     <div class="cta-group" style="margin-top:2rem;">
       <a href="https://app.aicareerbuilder.app" class="btn-primary" data-cta="llamada" target="_blank" rel="noopener">
-        Empezar gratis con mi CV →
+        Comienza gratis →
       </a>
     </div>
   </section>
@@ -1020,8 +975,8 @@
         <p>
           <strong class="gancho">Empecé en un call center.</strong>
           Soy Lucho (<strong>@where_lucho</strong>), administrador de empresas, y hoy trabajo
-          remoto como ingeniero de datos, sin título en sistemas: me formé con certificaciones
-          y un posgrado en Big Data.
+          remoto como ingeniero de datos, sin título en sistemas, pero eso no me impidió
+          cambiarme de carrera.
         </p>
         <p>
           Con ese sueldo financio lo mío: esta plataforma, que construyo en público.
@@ -1053,10 +1008,18 @@
         </p>
       </details>
       <details open>
+        <summary>¿Y si lo mío es una idea o un negocio?</summary>
+        <p>
+          Al entrar, elige «Proyecto propio» y describe tu idea en una o dos frases. La leo antes
+          de la llamada y en esos 15 minutos vemos cómo usar la IA para sacarla adelante.
+        </p>
+      </details>
+      <details open>
         <summary>¿Me garantizan el trabajo?</summary>
         <p>
           No, y desconfía de quien te lo garantice. Te damos el diagnóstico, el método y
-          las herramientas. Conseguirlo depende de tu perfil y de tu constancia.
+          las herramientas. Conseguirlo depende de tu perfil y de tu constancia. Si vienes con un
+          proyecto, tampoco te prometemos ventas ni ingresos: te ayudo a avanzar con un plan.
         </p>
       </details>
       <details open>
@@ -1090,9 +1053,9 @@
   <div class="cta-final-wrap">
     <div class="cta-final">
       <h2>NO PASES OTRO AÑO EN EL MISMO LUGAR</h2>
-      <p>El primer paso es gratis: sube tu CV y revísalo 15 minutos conmigo.</p>
+      <p>El primer paso es gratis: sube tu CV o describe tu proyecto, y lo revisamos 15 minutos juntos.</p>
       <a href="https://app.aicareerbuilder.app" class="btn-primary" data-cta="cierre" target="_blank" rel="noopener">
-        Analizar mi CV gratis →
+        Comienza gratis →
       </a>
     </div>
   </div>
