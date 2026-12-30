@@ -166,21 +166,6 @@
 
     h1 span { color: var(--white); }
 
-    .hero-sub {
-      font-size: clamp(1rem, 2.5vw, 1.2rem);
-      color: var(--gray);
-      max-width: 580px;
-      margin: 0 auto 2.5rem;
-    }
-
-    .hero-sub strong { color: var(--white); }
-
-    .hero-nota {
-      font-size: 0.82rem;
-      color: var(--gray);
-      margin-top: 1.1rem;
-    }
-
     .cta-group {
       display: flex;
       gap: 1rem;
@@ -236,43 +221,6 @@
       color: var(--yellow);
     }
 
-    /* ── TRUST BAR ───────────────────────────────── */
-    .trust {
-      max-width: 860px;
-      margin: 0 auto 4rem;
-      padding: 0 2rem;
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      row-gap: 1.5rem;
-    }
-
-    .trust-item {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.25rem;
-      padding: 0 1rem;
-    }
-
-    .trust-item + .trust-item { border-left: 1px solid #1a1a1a; }
-
-    .trust-num {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 2rem;
-      color: var(--yellow);
-      letter-spacing: 2px;
-      line-height: 1;
-    }
-
-    .trust-label {
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: var(--gray);
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      text-align: center;
-    }
-
     /* ── SECCIONES ───────────────────────────────── */
     .section {
       max-width: 860px;
@@ -320,7 +268,7 @@
       color: var(--white);
       line-height: 1.25;
       max-width: 760px;
-      margin: 0 auto 0.9rem;
+      margin: 0 auto 2.5rem;
     }
     .hero-hook a { color: var(--yellow); text-decoration: none; }
 
@@ -665,11 +613,6 @@
       .camino { flex-direction: column; align-items: center; }
       .camino-node { max-width: 100%; width: 100%; }
       .camino-arrow { transform: rotate(90deg); padding: 0.4rem 0; }
-      .trust { grid-template-columns: repeat(2, 1fr); padding: 0 1rem; margin-bottom: 3rem; }
-      .trust-item { padding: 0 0.5rem; }
-      .trust-item:nth-child(odd) { border-left: none; }
-      .trust-num { font-size: 1.8rem; }
-
       nav { padding: 0.6rem 1.25rem; }
       .nav-brand { font-size: 1.2rem; letter-spacing: 2px; }
       .nav-by, .nav-mi { display: none; }
@@ -678,7 +621,6 @@
       .hero { padding: 2.5rem 1.5rem 3rem; }
       .badge { font-size: 0.62rem; letter-spacing: 0.8px; padding: 0.35rem 0.75rem; margin-bottom: 1.25rem; white-space: nowrap; }
       h1 { font-size: clamp(2.2rem, 10.8vw, 3.2rem); letter-spacing: 2px; }
-      .hero-sub { margin-bottom: 1.75rem; }
 
       .section { padding: 0 1.5rem; margin-bottom: 3.5rem; }
       .section-title { margin-bottom: 1.5rem; }
@@ -753,41 +695,13 @@
       o tienes una idea que quieres sacar adelante? <a href="#el-camino">Este es el camino que te propongo ↓</a>
     </p>
 
-    <p class="hero-sub">
-      Analiza tu CV gratis o describe tu proyecto, y revísalo conmigo en una llamada de 15 minutos:
-      te ayudo a trazar tu camino a un <strong>trabajo remoto en USD</strong> o a
-      <strong>potenciar tu idea con la IA</strong>.
-    </p>
-
     <div class="cta-group">
       <a href="https://app.aicareerbuilder.app" class="btn-primary" data-cta="hero" target="_blank" rel="noopener">
         Comienza gratis →
       </a>
       <a href="#como-funciona" class="btn-secondary">Ver cómo funciona</a>
     </div>
-
-    <p class="hero-nota">Es gratis y solo necesitas tu correo (y tu CV, si buscas trabajo remoto).</p>
   </section>
-
-  <!-- TRUST BAR -->
-  <div class="trust">
-    <div class="trust-item">
-      <span class="trust-num">Gratis</span>
-      <span class="trust-label">el análisis y la llamada</span>
-    </div>
-    <div class="trust-item">
-      <span class="trust-num">Sin tarjeta</span>
-      <span class="trust-label">no pedimos pago</span>
-    </div>
-    <div class="trust-item">
-      <span class="trust-num">En minutos</span>
-      <span class="trust-label">recibes tu resultado</span>
-    </div>
-    <div class="trust-item">
-      <span class="trust-num">En español</span>
-      <span class="trust-label">hecho para LATAM</span>
-    </div>
-  </div>
 
   <!-- ¿ES PARA TI? (las 3 situaciones de Camilo y quien tiene una idea propia) -->
   <section class="section">
